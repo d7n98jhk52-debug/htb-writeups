@@ -25,3 +25,13 @@
 - `reports/` — [предоставленный PDF по BlockSynergy](reports/BlockSynergy_HTB_RU.pdf).
 
 Рабочие артефакты эксплуатации не включены. В райтапах отдельно обозначено, какие детали не подтверждены исходными доказательствами.
+
+## Repository maintenance
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the branch/review workflow and
+[AGENTS.md](AGENTS.md) for scoped agent routing and exact local checks.
+Default `rg` searches respect [.ignore](.ignore); use explicit paths for relevant
+media, retained data or lockfiles. Search filters do not change Git tracking,
+sanitize evidence or grant research/deployment authorization.
+
+[Maintenance CI](.github/workflows/maintenance.yml) runs local documentation checks only on PRs and main; it does not run lab instructions or fetch linked pages.
