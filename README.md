@@ -33,3 +33,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the branch/review workflow and
 Default `rg` searches respect [.ignore](.ignore); use explicit paths for relevant
 media, retained data or lockfiles. Search filters do not change Git tracking,
 sanitize evidence or grant research/deployment authorization.
+
+[Maintenance CI](.github/workflows/maintenance.yml) runs local documentation checks only on PRs and main; it does not run lab instructions or fetch linked pages.

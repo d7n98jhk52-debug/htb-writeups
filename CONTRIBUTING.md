@@ -22,7 +22,7 @@ live target requests, research publication, worker activation or mailbox actions
 
 ## Verification
 
-Run `git diff --check`; validate changed relative Markdown links against tracked paths. This static documentation repository has no configured lint/typecheck/test/build command or CI/deployment workflow. Do not claim automated validation that does not exist.
+Run `git diff --check`; validate changed relative Markdown links against tracked paths. Run `python -B .github/scripts/check_docs.py` for local Markdown links. The maintenance workflow performs this offline documentation check for PRs and main. This static repository has no application lint/typecheck/test/build or deployment workflow. Do not claim automated validation that does not exist.
 
 ## Context and artifacts
 
